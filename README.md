@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0274-h-index](https://github.com/amar-jr/DSA/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/amar-jr/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/amar-jr/DSA/tree/master/0380-insert-delete-getrandom-o1) |
+| [0540-single-element-in-a-sorted-array](https://github.com/amar-jr/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/amar-jr/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0994-rotting-oranges](https://github.com/amar-jr/DSA/tree/master/0994-rotting-oranges) |
 | [1929-concatenation-of-array](https://github.com/amar-jr/DSA/tree/master/1929-concatenation-of-array) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/amar-jr/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/amar-jr/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0540-single-element-in-a-sorted-array](https://github.com/amar-jr/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 ## Sliding Window
 |  |
 | ------- |
