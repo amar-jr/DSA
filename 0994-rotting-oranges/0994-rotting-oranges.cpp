@@ -21,7 +21,7 @@ public:
             int size = rottenPos.size();
             for(int i = 0; i < size; i++){
                 auto pos = rottenPos.front();
-                for(auto temp : dim){
+                for(auto& temp : dim){
                     int v1 = pos.first+temp.first, v2 = pos.second+temp.second;
                     if(v1 < 0 || v1 >= grid.size() || v2 < 0 || v2 >= grid[0].size()) continue;
                     if(grid[v1][v2] == 0 || grid[v1][v2] == 2) continue;
