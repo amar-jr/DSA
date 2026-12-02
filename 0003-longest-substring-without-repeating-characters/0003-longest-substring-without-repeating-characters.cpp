@@ -1,32 +1,25 @@
 class Solution {
 public:
-    
     int lengthOfLongestSubstring(string s) {
-        int i=0,j=0;
+        int alp[128] = {0};
 
-        int ans=0;
-        int count=0;
-        int alphabets[128]={0};
-        while(j<s.size()){
-            if(alphabets[s[j]]==0){
-                alphabets[s[j]]+=1;
-                count++;
-                j++;
+        int size = s.size();
+        int count = 0;
+        int ans = 0; 
+        int l = 0;
+        for(int i = 0; i < size; i++){
+            if(alp[s[i]] > 0){
+                if(alp[s[i]] >= l){
+                    l = alp[s[i]];
+                }
+                count = i - l + 1;
+                
             }
             else{
-                while(i<j && s[i]!=s[j]){
-                    alphabets[s[i]]=0;
-                    i++;
-                }
-                if(s[i]==s[j]){
-                    // alphabets[s[i]-97]=0;
-                    count=j-i;
-                    i++;
-                }
-                // alphabets[s[j]-97]+=1;
-                j++;
+                count++;
             }
-            ans=max(ans,count);
+            alp[s[i]] = i+1;
+            ans = max(ans, count);
         }
         return ans;
     }
