@@ -34,8 +34,8 @@ public:
             if(flag) count++;
             
         }
-        for(auto i : grid){
-            for(auto j : i){
+        for(auto& i : grid){
+            for(auto& j : i){
                 if(j == 1) return -1;
             }
         }
