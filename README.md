@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/amar-jr/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/amar-jr/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [0560-subarray-sum-equals-k](https://github.com/amar-jr/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0994-rotting-oranges](https://github.com/amar-jr/DSA/tree/master/0994-rotting-oranges) |
 | [1929-concatenation-of-array](https://github.com/amar-jr/DSA/tree/master/1929-concatenation-of-array) |
 ## Divide and Conquer
 |  |
@@ -179,4 +180,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/amar-jr/DSA/tree/master/0380-insert-delete-getrandom-o1) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/amar-jr/DSA/tree/master/0994-rotting-oranges) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/amar-jr/DSA/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
