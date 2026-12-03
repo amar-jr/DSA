@@ -1,14 +1,18 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        int n=nums.size();
-        for(int i=0;i<n-1;i++){
-            for(int j=i+1;j<n;j++){
-                if(nums[i]+nums[j]==target){
-                    return {i,j};
-                }
+        unordered_map<int,int> prefix;
+
+        vector<int> ans;
+        for(int i = 0; i < nums.size(); i++){
+            if(prefix.find(target - nums[i]) != prefix.end()){
+                ans.push_back(prefix[target - nums[i]]);
+                ans.push_back(i);
+                break;
             }
+            prefix[nums[i]] = i;
         }
-        return {-1,-1};
+        if(ans.size() == 0) return {-1,-1};
+        return ans;
     }
 };
