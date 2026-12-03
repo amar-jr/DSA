@@ -25,7 +25,6 @@ public:
             for(int i = 0; i < size; i++){
                 TreeNode* nodes = treeData.front();
                 treeData.pop();
-                if(nodes == NULL) continue;
 
                 temp.push_back(nodes->val);
                 if(nodes->left != NULL) treeData.push(nodes->left);
