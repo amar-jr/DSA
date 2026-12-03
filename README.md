@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/amar-jr/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/amar-jr/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/amar-jr/DSA/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/amar-jr/DSA/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/amar-jr/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/amar-jr/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/amar-jr/DSA/tree/master/0238-product-of-array-except-self) |
@@ -185,9 +186,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/amar-jr/DSA/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/amar-jr/DSA/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/amar-jr/DSA/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/amar-jr/DSA/tree/master/0994-rotting-oranges) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/amar-jr/DSA/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/amar-jr/DSA/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
