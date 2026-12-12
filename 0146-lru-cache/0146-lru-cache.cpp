@@ -19,8 +19,6 @@ class Node{
             prev->next = this;
         }
     }
-
-
 };
 
 class LRUCache {
@@ -90,9 +88,6 @@ public:
             cacheNode->data.second = value;
             linkNode(cacheNode);
             return;
-            // lruHash.erase(cacheNode->data.first);
-            // delete cacheNode;
-            // count--;
         }
         
         if(count >= capacity){
