@@ -9,16 +9,6 @@ class Node{
         prev = NULL;
         next = NULL;
     }
-
-    Node(int key, int data, Node* prev){
-        this->data.second = data;
-        this->data.first = key;
-
-        if(prev != NULL){
-            this->prev = prev;
-            prev->next = this;
-        }
-    }
 };
 
 class LRUCache {
