@@ -83,6 +83,7 @@ public:
         if(count >= capacity){
             Node* todel = deleteNode(firstNode->next);
             lruHash.erase(todel->data.first);
+            count--;
             delete todel;
         }
         cacheNode = new Node(key, value);
