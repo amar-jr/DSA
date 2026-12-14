@@ -9,19 +9,20 @@ public:
             hashData[nums[i]] = 1;
         }
 
-        int count = 1;
+        
         int ans = 0;
         for(auto &val : hashData){
-            if(hashData.find(val.first-1) == hashData.end()){
+            int count = 1;
+            if(hashData.find(val.first-1) == hashData.end() || val.first-1 == INT_MAX){
                 int temp = val.first+1;
                 while(hashData.find(temp) != hashData.end()){
                     count++;
                     temp += 1;
+                    if(temp == INT_MIN) break;
                     
                 }
                 ans = max(ans, count);
             }
-            count = 1;
         }
         return ans;
     }
