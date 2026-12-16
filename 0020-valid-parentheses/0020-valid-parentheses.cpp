@@ -17,8 +17,7 @@ public:
                 parentheses.pop();
             }
             else{
-                parentheses.push(val);
-                break;
+                return false;
             } 
         }
 
