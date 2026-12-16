@@ -41,8 +41,6 @@ public:
                 if(nums[i+1] >= nums[i-1]){
                     temp += preVal;
                 }
-                ans = max(ans, temp);
-                temp = 0;
             }
             else{
                 if(i == 0){
