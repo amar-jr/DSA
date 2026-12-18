@@ -2,7 +2,7 @@ class Solution {
 public:
     int maxArea(vector<int>& height) {
         
-        int ans=INT_MIN;
+        int ans=0;
         int s=height.size();
         
         int i=0,e=s-1;
