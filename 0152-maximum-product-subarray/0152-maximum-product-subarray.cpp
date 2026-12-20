@@ -4,16 +4,31 @@ public:
         if(nums.size() == 1) return nums[0];
 
         int size = nums.size();
-        int ans = 0;
+        
+        pair<int,int> negative = {-1, 1};
+        
+        int pro = 1, ans = 0;
         for(int i = 0; i < size; i++){
-            int pro = 1;
-            for(int j = i; j < size; j++){
-                pro *= nums[j];
-                ans = max(ans, pro);
+            if(pro == 0){
+                negative.first = -1;
+                negative.second = 1;
+                pro = 1;
             }
 
+            pro *= nums[i];
+            if(pro == 0) continue;
+
+            if(pro < 0 && negative.first != -1){
+                ans = max(ans, (pro/negative.second));
+            }
+
+            if(nums[i] < 0 && negative.first == -1){
+                negative.first = i;
+                negative.second = pro;
+            }
+            
+            ans = max(ans, pro);
         }
         return ans;
-
     }
 };
