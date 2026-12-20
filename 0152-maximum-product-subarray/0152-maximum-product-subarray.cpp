@@ -7,7 +7,7 @@ public:
         
         pair<int,int> negative = {-1, 1};
         
-        int pro = 1, ans = 0;
+        int pro = 1, ans = INT_MIN;
         for(int i = 0; i < size; i++){
             if(pro == 0){
                 negative.first = -1;
@@ -16,7 +16,6 @@ public:
             }
 
             pro *= nums[i];
-            if(pro == 0) continue;
 
             if(pro < 0 && negative.first != -1){
                 ans = max(ans, (pro/negative.second));
@@ -26,7 +25,7 @@ public:
                 negative.first = i;
                 negative.second = pro;
             }
-            
+
             ans = max(ans, pro);
         }
         return ans;
