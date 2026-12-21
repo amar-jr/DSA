@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/amar-jr/DSA/tree/master/0078-subsets) |
+| [0371-sum-of-two-integers](https://github.com/amar-jr/DSA/tree/master/0371-sum-of-two-integers) |
 ## Database
 |  |
 | ------- |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/amar-jr/DSA/tree/master/0189-rotate-array) |
+| [0371-sum-of-two-integers](https://github.com/amar-jr/DSA/tree/master/0371-sum-of-two-integers) |
 | [0380-insert-delete-getrandom-o1](https://github.com/amar-jr/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 ## Counting Sort
 |  |
