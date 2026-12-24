@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/amar-jr/DSA/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/amar-jr/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/amar-jr/DSA/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/amar-jr/DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/amar-jr/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amar-jr/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/amar-jr/DSA/tree/master/0152-maximum-product-subarray) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/amar-jr/DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/amar-jr/DSA/tree/master/0189-rotate-array) |
 | [0371-sum-of-two-integers](https://github.com/amar-jr/DSA/tree/master/0371-sum-of-two-integers) |
 | [0380-insert-delete-getrandom-o1](https://github.com/amar-jr/DSA/tree/master/0380-insert-delete-getrandom-o1) |
@@ -256,4 +258,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/amar-jr/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/amar-jr/DSA/tree/master/0022-generate-parentheses) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/amar-jr/DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
