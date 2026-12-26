@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0274-h-index](https://github.com/amar-jr/DSA/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/amar-jr/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/amar-jr/DSA/tree/master/0380-insert-delete-getrandom-o1) |
+| [0518-coin-change-ii](https://github.com/amar-jr/DSA/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/amar-jr/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/amar-jr/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0994-rotting-oranges](https://github.com/amar-jr/DSA/tree/master/0994-rotting-oranges) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/amar-jr/DSA/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/amar-jr/DSA/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/amar-jr/DSA/tree/master/0392-is-subsequence) |
+| [0518-coin-change-ii](https://github.com/amar-jr/DSA/tree/master/0518-coin-change-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/amar-jr/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Quicksort
 |  |
@@ -262,4 +264,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/amar-jr/DSA/tree/master/0070-climbing-stairs) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/amar-jr/DSA/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/amar-jr/DSA/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
