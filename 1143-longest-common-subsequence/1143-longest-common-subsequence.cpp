@@ -5,7 +5,7 @@ public:
 
         if(arr[i][j] != -1) return arr[i][j];
         if(text1[i] == text2[j]){
-            return 1 + solve(i+1, j+1, text1, text2, arr);
+            return arr[i][j] = 1 + solve(i+1, j+1, text1, text2, arr);
         }
         else{
             return arr[i][j] = max(solve(i+1, j, text1, text2, arr), solve(i, j+1, text1, text2, arr));
