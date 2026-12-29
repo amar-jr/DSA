@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/amar-jr/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/amar-jr/DSA/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/amar-jr/DSA/tree/master/0392-is-subsequence) |
+| [1143-longest-common-subsequence](https://github.com/amar-jr/DSA/tree/master/1143-longest-common-subsequence) |
 ## Sorting
 |  |
 | ------- |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/amar-jr/DSA/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/amar-jr/DSA/tree/master/0392-is-subsequence) |
 | [0518-coin-change-ii](https://github.com/amar-jr/DSA/tree/master/0518-coin-change-ii) |
+| [1143-longest-common-subsequence](https://github.com/amar-jr/DSA/tree/master/1143-longest-common-subsequence) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/amar-jr/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Quicksort
 |  |
@@ -279,4 +281,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/amar-jr/DSA/tree/master/0300-longest-increasing-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/amar-jr/DSA/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
